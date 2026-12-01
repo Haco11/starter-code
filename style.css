@@ -211,5 +211,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       border-radius: var(--size-xxs);
       color: var(--white);
     }
+    .header__hamburger {
+      display: none;
+    }
   }
 }
