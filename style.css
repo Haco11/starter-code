@@ -180,6 +180,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   .header__logo {
     display: flex;
     font-size: var(--size-md);
+    align-items: center;
     gap: var(--size-xxs);
     font-weight: 700;
   }
@@ -213,6 +214,21 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     }
     .header__hamburger {
       display: none;
+      color: var(--black);
+    }
+  }
+}
+/*  media queries */
+@media (max-width: 900px) {
+  .header {
+    .header__nav,
+    .header__action {
+      display: none;
+    }
+    .header__actions {
+      .header__hamburger {
+        display: block;
+      }
     }
   }
 }
