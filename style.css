@@ -177,6 +177,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   align-items: center;
   margin: 0 auto;
   padding: var(--size-md);
+  min-height: 6.5rem;
   .header__logo {
     display: flex;
     font-size: var(--size-md);
@@ -214,7 +215,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     }
     .header__hamburger {
       display: none;
-      color: var(--black);
     }
   }
 }
