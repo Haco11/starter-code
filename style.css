@@ -36,6 +36,7 @@
   /* Sizes */
   --size-xxs: 0.25rem;
   --size-xs: 0.5rem;
+  --size-xms: 0.75rem;
   --size-sm: 1rem;
   --size-md: 1.5rem;
   --size-lg: 2rem;
@@ -338,7 +339,85 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     cursor: pointer;
   }
 }
+/* Events */
+.events {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--size-lg);
 
+  .events__header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--size-md);
+    align-items: end;
+    h2 {
+      font-size: clamp(1rem, 4vw, 1.5rem);
+      font-weight: 700;
+    }
+    .event__link {
+      color: var(--purple-600);
+      font-weight: 700;
+      font-size: clamp(0.75rem, 2.5vw, 1rem);
+      white-space: nowrap;
+    }
+  }
+
+  .events__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.65rem), 1fr));
+    gap: var(--size-md);
+  }
+  .events__card {
+    border-radius: var(--size-xs);
+    border: 1px solid var(--gray-100);
+    overflow: hidden;
+  }
+
+  .events__image {
+    display: grid;
+
+    img,
+    svg {
+      grid-area: 1/1;
+    }
+    svg {
+      justify-self: end;
+      margin: var(--size-md);
+      color: white;
+    }
+  }
+  .events__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+    margin-top: var(--size-sm);
+    padding: var(--size-xs);
+    h3 {
+      font-weight: 700;
+    }
+    p {
+      font-weight: 300;
+      color: var(--gray-600);
+    }
+    .events__meta {
+      display: flex;
+      justify-content: space-between;
+      .events__tagline {
+        background-color: var(--purple-100);
+        color: var(--purple-600);
+        text-transform: uppercase;
+        font-weight: 700;
+        padding: var(--size-xs);
+        font-size: var(--size-xms);
+        border-radius: var(--size-xxs);
+      }
+      .events__date {
+        font-size: var(--size-sm);
+        color: var(--gray-600);
+      }
+    }
+  }
+}
 /*  media queries */
 @media (max-width: 900px) {
   .header {
