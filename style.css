@@ -349,19 +349,22 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     display: flex;
     justify-content: space-between;
     margin-bottom: var(--size-md);
+    align-items: end;
     h2 {
-      font-size: var(--size-md);
+      font-size: clamp(1rem, 4vw, 1.5rem);
       font-weight: 700;
     }
     .event__link {
       color: var(--purple-600);
       font-weight: 700;
+      font-size: clamp(0.75rem, 2.5vw, 1rem);
+      white-space: nowrap;
     }
   }
 
   .events__grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.65rem), 1fr));
     gap: var(--size-md);
   }
   .events__card {
