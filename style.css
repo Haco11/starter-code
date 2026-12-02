@@ -294,6 +294,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 /*  media queries */
 @media (max-width: 900px) {
   .header {
+    padding: var(--size-sm);
+
     .header__nav,
     .header__action {
       display: none;
@@ -301,6 +303,39 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     .header__actions {
       .header__hamburger {
         display: block;
+      }
+    }
+  }
+  .hero {
+    padding: var(--size-sm);
+    flex-direction: column;
+    .hero__images {
+      flex: none;
+      width: 100%;
+      grid-template-columns: 1.5fr 0.75fr 1fr;
+      grid-template-rows: minmax(0, 1fr);
+      aspect-ratio: auto;
+      max-height: 17rem;
+      img:first-child {
+        grid-row: auto;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    .hero__actions {
+      .hero__button {
+        padding: var(--size-xs) var(--size-sm);
+      }
+    }
+
+    .hero__images {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--size-xs);
+      img {
+        aspect-ratio: 1/1;
       }
     }
   }
