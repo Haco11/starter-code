@@ -338,7 +338,50 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     cursor: pointer;
   }
 }
+/* Events */
+.events {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--size-lg);
 
+  .events__header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--size-md);
+    h2 {
+      font-size: var(--size-md);
+      font-weight: 700;
+    }
+    .event__link {
+      color: var(--purple-600);
+      font-weight: 700;
+    }
+  }
+
+  .events__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--size-md);
+  }
+  .events__card {
+    border-radius: var(--size-xs);
+    overflow: hidden;
+  }
+
+  .events__image {
+    display: grid;
+
+    img,
+    svg {
+      grid-area: 1/1;
+    }
+    svg {
+      justify-self: end;
+      margin: var(--size-md);
+      color: white;
+    }
+  }
+}
 /*  media queries */
 @media (max-width: 900px) {
   .header {
