@@ -169,14 +169,14 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   white-space: nowrap;
   border: 0;
 }
-
+/* Header */
 .header {
   display: flex;
   justify-content: space-between;
   max-width: var(--content-max-width);
   align-items: center;
   margin: 0 auto;
-  padding: var(--size-md);
+  padding: var(--size-lg);
   min-height: 6.5rem;
   .header__logo {
     display: flex;
@@ -218,6 +218,40 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     }
   }
 }
+/* Hero */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  justify-content: space-between;
+  padding: var(--size-lg);
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-md);
+  }
+  .hero__content-tagline {
+    font-size: var(--size-md-);
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--purple-600);
+    background-color: var(--purple-100);
+    max-width: fit-content;
+    padding: var(--size-xs);
+  }
+  .hero__content-title {
+    font-size: clamp(4.5rem, 3vw, 3.5rem);
+    font-weight: 900;
+    line-height: 1.2;
+    max-width: 15ch;
+  }
+  .hero__content-description {
+    font-size: var(--size-md);
+    max-width: 50ch;
+  }
+}
+
 /*  media queries */
 @media (max-width: 900px) {
   .header {
