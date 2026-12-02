@@ -36,6 +36,7 @@
   /* Sizes */
   --size-xxs: 0.25rem;
   --size-xs: 0.5rem;
+  --size-xms: 0.75rem;
   --size-sm: 1rem;
   --size-md: 1.5rem;
   --size-lg: 2rem;
@@ -365,6 +366,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   }
   .events__card {
     border-radius: var(--size-xs);
+    border: 1px solid var(--gray-100);
     overflow: hidden;
   }
 
@@ -379,6 +381,37 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       justify-self: end;
       margin: var(--size-md);
       color: white;
+    }
+  }
+  .events__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-sm);
+    margin-top: var(--size-sm);
+    padding: var(--size-xs);
+    h3 {
+      font-weight: 700;
+    }
+    p {
+      font-weight: 300;
+      color: var(--gray-600);
+    }
+    .events__meta {
+      display: flex;
+      justify-content: space-between;
+      .events__tagline {
+        background-color: var(--purple-100);
+        color: var(--purple-600);
+        text-transform: uppercase;
+        font-weight: 700;
+        padding: var(--size-xs);
+        font-size: var(--size-xms);
+        border-radius: var(--size-xxs);
+      }
+      .events__date {
+        font-size: var(--size-sm);
+        color: var(--gray-600);
+      }
     }
   }
 }
