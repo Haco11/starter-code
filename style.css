@@ -232,7 +232,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     gap: var(--size-md);
   }
   .hero__content-tagline {
-    font-size: var(--size-md-);
+    font-size: clamp(0.75rem, 2vw, 1rem);
     font-weight: 700;
     text-transform: uppercase;
     color: var(--purple-600);
@@ -241,14 +241,34 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     padding: var(--size-xs);
   }
   .hero__content-title {
-    font-size: clamp(4.5rem, 3vw, 3.5rem);
+    font-size: clamp(2rem, 5vw, 5.5rem);
     font-weight: 900;
     line-height: 1.2;
     max-width: 15ch;
   }
   .hero__content-description {
-    font-size: var(--size-md);
+    font-size: clamp(1.25rem, 3vw, 1.5rem);
     max-width: 50ch;
+  }
+  .hero__actions {
+    display: flex;
+    gap: var(--size-md);
+    flex-wrap: wrap;
+
+    .hero__button {
+      padding: var(--size-sm) var(--size-md);
+      border-radius: var(--size-xxs);
+      font-weight: 500;
+      font-size: var(--size-sm);
+      &:first-child {
+        background-color: var(--purple-600);
+        color: var(--white);
+      }
+      &:last-child {
+        color: var(--purple-600);
+        border: 1px solid var(--purple-600);
+      }
+    }
   }
 }
 
