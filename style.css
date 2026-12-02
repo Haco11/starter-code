@@ -309,6 +309,9 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
   .hero {
     padding: var(--size-sm);
     flex-direction: column;
+    .hero__content-title {
+      max-width: 100%;
+    }
     .hero__images {
       flex: none;
       width: 100%;
