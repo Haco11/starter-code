@@ -235,7 +235,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     gap: var(--size-md);
   }
   .hero__content-tagline {
-    font-size: clamp(0.75rem, 2vw, 1rem);
+    font-size: 0.75rem;
+    border-radius: var(--size-xxs);
     font-weight: 700;
     text-transform: uppercase;
     color: var(--purple-600);
@@ -250,8 +251,8 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     max-width: 15ch;
   }
   .hero__content-description {
-    font-size: clamp(1rem, 2vw, 1.125rem);
-    max-width: 50ch;
+    font-size: clamp(0.85rem, 2vw, 1rem);
+    color: var(--gray-600);
   }
   .hero__actions {
     display: flex;
@@ -259,7 +260,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     flex-wrap: wrap;
 
     .hero__button {
-      padding: var(--size-sm) var(--size-md);
+      padding: var(--size-xs) var(--size-md);
       border-radius: var(--size-xxs);
       font-weight: 500;
       font-size: var(--size-sm);
