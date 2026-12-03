@@ -515,7 +515,71 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     }
   }
 }
+/* Footer */
+.footer {
+  background-color: var(--gray-900);
+  color: var(--white);
 
+  .footer__content {
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+    padding: var(--size-lg);
+    display: grid;
+    grid-template-columns: 2fr repeat(3, 1fr);
+  }
+
+  .footer__brand {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-xs);
+
+    p {
+      max-width: 16rem;
+      font-size: var(--size-xms);
+      color: var(--gray-300);
+    }
+  }
+  .footer__logo {
+    display: flex;
+    align-items: center;
+    gap: var(--size-xxs);
+    font-weight: 700;
+  }
+  .footer__socials {
+    display: flex;
+    gap: var(--size-sm);
+    svg {
+      box-sizing: content-box;
+      padding: var(--size-xs);
+      border: 1px solid var(--gray-300);
+      border-radius: 100%;
+
+      color: var(--gray-300);
+    }
+  }
+  .footer__nav,
+  .footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-xs);
+
+    h2 {
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--gray-300);
+      font-size: var(--size-xms);
+    }
+
+    ul,
+    address {
+      display: flex;
+      flex-direction: column;
+      gap: var(--size-xs);
+      font-size: var(--size-xms);
+      color: var(--gray-400);
+    }
+  }
+}
 @media (max-width: 600px) {
   .hero {
     .hero__actions {
@@ -557,6 +621,16 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     .info__item {
       flex-direction: column;
       text-align: center;
+    }
+  }
+
+  .footer {
+    .footer__content {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--size-md);
+    }
+    .footer__brand {
+      grid-column: span 2;
     }
   }
 }
