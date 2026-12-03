@@ -428,13 +428,11 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     margin: 0 auto;
     display: flex;
     gap: var(--size-lg);
-    flex-wrap: wrap;
-    justify-content: space-between;
   }
   .info__item {
     display: flex;
     align-items: center;
-    flex: 0 1 18rem;
+    flex: 1;
     gap: var(--size-md);
     padding: var(--size-md);
   }
@@ -452,7 +450,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     display: flex;
     flex-direction: column;
     gap: var(--size-xxs);
-    max-width: 12rem;
+    max-width: 11rem;
     h3 {
       font-size: var(--size-sm);
       font-weight: 700;
@@ -509,6 +507,13 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       }
     }
   }
+
+  .info {
+    .info__item {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
 }
 
 @media (max-width: 600px) {
@@ -541,6 +546,17 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     .search__button {
       grid-column: auto;
       width: 100%;
+    }
+  }
+
+  .info {
+    .info__list {
+      flex-direction: column;
+    }
+
+    .info__item {
+      flex-direction: column;
+      text-align: center;
     }
   }
 }
