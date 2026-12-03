@@ -623,4 +623,14 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       text-align: center;
     }
   }
+
+  .footer {
+    .footer__content {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--size-md);
+    }
+    .footer__brand {
+      grid-column: span 2;
+    }
+  }
 }
