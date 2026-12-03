@@ -557,6 +557,28 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       color: var(--gray-300);
     }
   }
+  .footer__nav,
+  .footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-xs);
+
+    h2 {
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--gray-300);
+      font-size: var(--size-xms);
+    }
+
+    ul,
+    address {
+      display: flex;
+      flex-direction: column;
+      gap: var(--size-xs);
+      font-size: var(--size-xms);
+      color: var(--gray-400);
+    }
+  }
 }
 @media (max-width: 600px) {
   .hero {
