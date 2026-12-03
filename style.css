@@ -403,13 +403,31 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       display: flex;
       justify-content: space-between;
       .events__tagline {
-        background-color: var(--purple-100);
-        color: var(--purple-600);
         text-transform: uppercase;
-        font-weight: 700;
+        font-weight: 800;
         padding: var(--size-xs);
         font-size: var(--size-xms);
         border-radius: var(--size-xxs);
+        &.events__tagline--konsert {
+          background-color: var(--purple-100);
+          color: var(--purple-800);
+        }
+        &.events__tagline--market {
+          background-color: var(--emerald-100);
+          color: var(--emerald-800);
+        }
+        &.events__tagline--workshop {
+          background-color: var(--orange-100);
+          color: var(--orange-800);
+        }
+        &.events__tagline--familj {
+          background-color: var(--pink-100);
+          color: var(--pink-800);
+        }
+        &.events__tagline--sport {
+          background-color: var(--blue-100);
+          color: var(--blue-800);
+        }
       }
       .events__date {
         font-size: var(--size-sm);
