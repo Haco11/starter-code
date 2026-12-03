@@ -451,7 +451,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     flex-direction: column;
     gap: var(--size-xxs);
     max-width: 11rem;
-    h3 {
+    h2 {
       font-size: var(--size-sm);
       font-weight: 700;
     }
