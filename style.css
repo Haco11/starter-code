@@ -197,6 +197,9 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
         color: var(--purple-600);
       }
     }
+    li {
+      color: var(--gray-600);
+    }
     li:first-child {
       color: var(--purple-600);
     }
