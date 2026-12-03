@@ -209,7 +209,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
       color: var(--purple-600);
     }
     .header__action {
-      padding: var(--size-sm) var(--size-md);
+      padding: var(--size-xs) var(--size-md);
       background-color: var(--purple-600);
       border-radius: var(--size-xxs);
       color: var(--white);
